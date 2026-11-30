@@ -69,7 +69,7 @@ Key points:
 
 
 ## MODEL GRAPH
-<img width="1198" height="1600" alt="image" src="https://github.com/user-attachments/assets/78381129-9b4e-4c18-ba22-b6d16e180f27" />
+<img width="1006" height="1280" alt="image" src="https://github.com/user-attachments/assets/b163c494-7997-4e6f-a3e9-536ae3d66d20" />
 
 
 ---
