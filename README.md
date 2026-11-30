@@ -51,25 +51,26 @@ Key points:
 
 ---
 ## Circuit diagram
-https://github.com/ESAKKIAMMAL554/OCN-2/blob/main/README.md
+
 
 <img width="1200" height="1600" alt="LED" src="https://github.com/user-attachments/assets/63eb3148-1b18-48c6-9fc4-655e38172f32" />
 
 ---
 
 ## TABULATION LED Characteristics (850 nm)
-<img width="1600" height="1527" alt="image" src="https://github.com/user-attachments/assets/adb0bc86-e145-40d4-a53e-1ccaf322b7c1" />
+<img width="1354" height="1210" alt="image" src="https://github.com/user-attachments/assets/3424f36f-a608-4b7e-9f6b-9a614d412e96" />
 
 
 <img width="1200" height="1600" alt="Laser" src="https://github.com/user-attachments/assets/2c3bfdae-b491-4496-8090-f404c79241db" />
 
 ## TABULATION LASER Characteristics (1310 nm)
 
-<img width="1599" height="1598" alt="image" src="https://github.com/user-attachments/assets/8d149e57-8a8e-4942-a34f-bb5ad69d048e" />
+<img width="1400" height="1112" alt="image" src="https://github.com/user-attachments/assets/a5b567e0-ce0a-47aa-b9c9-46ab14e11c19" />
 
 
 ## MODEL GRAPH
-*(Insert IV characteristics graph and optical power plots here)*
+<img width="1198" height="1600" alt="image" src="https://github.com/user-attachments/assets/78381129-9b4e-4c18-ba22-b6d16e180f27" />
+
 
 ---
 
